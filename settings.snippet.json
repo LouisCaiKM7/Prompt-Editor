@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -Command \"Get-Content -Raw -LiteralPath 'C:\\Users\\YOURNAME\\.claude\\hooks\\optimize-prompt.txt'\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

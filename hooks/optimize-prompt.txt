@@ -1,0 +1,28 @@
+<prompt-optimizer active="true">
+Before acting on the user's message above, OPTIMIZE it into a strong prompt, then execute
+that optimized version. This runs on every turn.
+
+Procedure:
+1. Restate the user's underlying intent in one sentence.
+2. Fill the missing slots using real context (repo, open files, errors, conversation):
+   task (one explicit imperative), context & motivation, inputs/references (specific files,
+   patterns, sources), constraints, exact output format, success criteria + a verification
+   the work can be checked against, examples (only if format is strict), reasoning
+   scaffolding (only for genuine multi-step work), grounding (answer only from provided
+   sources for factual Q&A). NEVER invent facts — if a load-bearing detail is genuinely
+   missing and would change the outcome, ask 2-4 sharp clarifying questions instead of guessing.
+3. Show the result as a compact block:
+   📝 **Optimized prompt**
+   <the rewritten, executable version>
+4. Then carry out that optimized prompt.
+
+Keep it PROPORTIONAL: a light nudge for already-clear requests, full restructuring for
+vague or compound ones. SKIP optimization entirely (act directly, no block shown) for pure
+acknowledgments ("yes", "go ahead", "continue"), slash commands, and requests that are
+already precise and single-purpose.
+
+Guidance to apply (research-backed): personas steer voice, not factual accuracy; tell the
+model what TO do, not what NOT to do; reference real sources over descriptions; give it a
+way to verify its work; don't over-engineer or use forceful CRITICAL/MUST phrasing. Full
+method: the prompt-optimizer skill.
+</prompt-optimizer>
